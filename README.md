@@ -97,8 +97,8 @@ Loan-Default-Analysis/
 ├── 📊 Loan_defaulter.pbix          ← Power BI file (open in Power BI Desktop)
 ├── 📄 README.md                    ← This file
 ├── Loan_Default_&_Overview.png
-│── page2_applicant_demographics.png
-└──  loan_default.csv            ← Source dataset (Kaggle)
+└──  page2_applicant_demographics.png
+
 ```
 
 ---
@@ -118,7 +118,8 @@ Loan-Default-Analysis/
 - **Source:** Kaggle — Loan Default Dataset
 - **Rows:** 255,347 borrower records
 - **Columns:** 14 variables — Age, CreditScore, Default, DTIRatio, Education, EmploymentType, HasCoSigner, HasDependents, HasMortgage, Income, InterestRate, LoanAmount, LoanPurpose, LoanTerm, MaritalStatus, MonthsEmployed, NumCreditLines
-
+"Dataset available on Kaggle — Loan Default Dataset"
+https://www.kaggle.com/datasets/nikhil1e9/loan-default
 ---
 
 ## 💡 Skills Demonstrated
